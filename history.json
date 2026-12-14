@@ -1,0 +1,375 @@
+{
+ "_note": "최근 배포 기록(공개 · 앱은 읽지 않음)",
+ "deploys": [
+  {
+   "seq": 2,
+   "generated_at": "2026-10-17T19:49:37+09:00",
+   "files": {
+    "events": {
+     "path": "events.d6066b188b44.json",
+     "sha256": "d6066b188b44302c7bad77b2a7aa787afb06581325383765e637ca597412e19b",
+     "bytes": 161159
+    },
+    "campaigns": {
+     "path": "campaigns.8a1f0f12b8de.json",
+     "sha256": "8a1f0f12b8debad80471e615e1ea035abd4bdce42cb7f70f8cbca8c9dacaa1d5",
+     "bytes": 344894
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 2,
+    "campaigns": 2,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "b4010af8bd8ec8d79954f8cdc4de17354245c4d28b48b5c69a163c99d06d9216",
+    "campaigns": "996d90e183a52da695d0acdd0545416b8d77e0ad267c54580bc0ed7f154561b0",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": false
+  },
+  {
+   "seq": 3,
+   "generated_at": "2026-10-18T09:56:43+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": false
+  },
+  {
+   "seq": 4,
+   "generated_at": "2026-10-26T11:52:57+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 5,
+   "generated_at": "2026-11-02T13:04:43+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 6,
+   "generated_at": "2026-11-09T13:12:32+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 7,
+   "generated_at": "2026-11-16T13:25:11+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 8,
+   "generated_at": "2026-11-23T14:23:01+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 9,
+   "generated_at": "2026-11-30T14:51:48+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 10,
+   "generated_at": "2026-12-07T14:53:20+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  },
+  {
+   "seq": 11,
+   "generated_at": "2026-12-14T21:06:16+09:00",
+   "files": {
+    "events": {
+     "path": "events.41038c3d1e19.json",
+     "sha256": "41038c3d1e199a892e52333d4325f2865b1206226831291b962a451f807dc91b",
+     "bytes": 163122
+    },
+    "campaigns": {
+     "path": "campaigns.a72cb526d4db.json",
+     "sha256": "a72cb526d4db0a324771b50e1c616ca734ad6f903c52deb209f7c471a631847e",
+     "bytes": 351295
+    },
+    "status": {
+     "path": "status.b01e9544545a.json",
+     "sha256": "b01e9544545ab2669e7f2bf15fd75ed28cbd51d0b65d671d89a6b21b07a44a82",
+     "bytes": 21
+    }
+   },
+   "file_seq": {
+    "events": 3,
+    "campaigns": 3,
+    "status": 2
+   },
+   "content_hash": {
+    "events": "04ded1cc83f45c6c97673c4e6933474b10dd9d30bf03bf6b1fab55e38b23afc2",
+    "campaigns": "d129503e4564c6b47cf22f2e135e053690efda878c6498405991899d1179a155",
+    "status": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   },
+   "counts": {
+    "events": 72,
+    "campaigns": 177,
+    "status": 0
+   },
+   "heartbeat": true
+  }
+ ]
+}
